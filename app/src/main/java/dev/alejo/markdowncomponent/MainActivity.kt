@@ -327,7 +327,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             MarkdownComponentTheme {
-
+                MarkdownExample()
             }
         }
     }
