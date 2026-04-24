@@ -1,6 +1,6 @@
 # Preview
 
-![Preview](https://github.com/jimmyplazas/Markdown-Compose/assets/preview.png)
+![https://github.com/jimmyplazas/Markdown-Compose/assets/preview.png](https://github.com/jimmyplazas/Markdown-Compose/blob/master/assets/preview.png?raw=true)
 
 # Example
 
