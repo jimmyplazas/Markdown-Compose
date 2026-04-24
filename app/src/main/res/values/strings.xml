@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">MarkdownComponent</string>
+    <string name="markdown_example">Example to [go to Google](https://google.com).</string>
+</resources>
