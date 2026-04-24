@@ -1,3 +1,7 @@
+# Preview
+
+![Preview](https://github.com/jimmyplazas/Markdown-Compose/assets/preview.png)
+
 # Example
 
 ```kotlin
@@ -220,20 +224,19 @@ fun String.toAnnotatedString(
 @Composable
 private fun MarkdownHeader(block: MarkdownBlock.Header, style: MarkdownStyle) {
     val headerSizeMultiplier = when (block.level) {
-        1 -> 1.5f
-        2 -> 1.4f
-        3 -> 1.3f
-        4 -> 1.2f
-        5 -> 1.1f
-        else -> 1.0f
+        1 -> 1.02f
+        2 -> 0.76f
+        3 -> 0.59f
+        4 -> 0.51f
+        5 -> 0.42f
+        else -> 0.34f
     }
 
     Text(
         text = block.text, style = style.headerStyle.copy(
             fontSize = style.headerStyle.fontSize * headerSizeMultiplier,
             fontWeight = FontWeight.ExtraBold
-        ),
-        modifier = Modifier.padding(top = 8.dp, bottom = 4.dp)
+        )
     )
 }
 
@@ -242,7 +245,7 @@ private fun MarkdownList(block: MarkdownBlock.BulletList, style: MarkdownStyle) 
     Column {
         block.items.forEach { item ->
             Row(modifier = Modifier.padding(start = 8.dp, bottom = 4.dp)) {
-                Text("• ", style = style.bodyStyle)
+                Text("• ", style = style.bodyStyle, modifier = Modifier.padding(horizontal = 8.dp))
                 Text(text = item, style = style.bodyStyle)
             }
         }
